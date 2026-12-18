@@ -1,0 +1,8 @@
+[submodule "plugins/runtime"]
+	path = plugins/runtime
+	url = https://github.com/Fishofriver/lume-plugin-runtime.git
+	branch = main
+[submodule "plugins/office"]
+	path = plugins/office
+	url = https://github.com/Fishofriver/lume-plugin-office.git
+	branch = main
