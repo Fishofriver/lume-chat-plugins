@@ -16,7 +16,7 @@ https://github.com/Fishofriver/lume-chat-plugins/releases/latest/download/index.
 
 ## 目录结构
 
-- `index.json` — 经 Ed25519 签名的插件索引（同时作为 Release `v1.0.0` 附件发布）
+- `index.json` — 经 Ed25519 签名的插件索引（同时作为最新 Release 附件发布）
 - `public-key.txt` — 验证索引与安装包用的 32 字节 Ed25519 公钥（Base64）
 - `plugins/runtime` — 子仓库 `lume-plugin-runtime`（虚拟运行环境 `lume.runtime.linux`）
 - `plugins/office` — 子仓库 `lume-plugin-office`（办公文件能力 `lume.office.libreoffice`）
@@ -24,10 +24,10 @@ https://github.com/Fishofriver/lume-chat-plugins/releases/latest/download/index.
 ## 发布关系
 
 - 虚拟运行环境 `v1.0.1` 安装包发布在 `lume-plugin-runtime` 的 Release `v1.0.1`。
-- 办公文件插件 `v1.0.0` 安装包发布在 `lume-plugin-office` 的 Release `v1.0.0`。
-- 本管理仓库的 Release `v1.0.0` 发布 `index.json`；索引内的 `downloadUrl` 指向上述
+- 办公文件插件 `v1.1.0` 安装包发布在 `lume-plugin-office` 的 Release `v1.1.0`。
+- 本管理仓库的 Release `v1.1.0` 发布 `index.json`；索引内的 `downloadUrl` 指向上述
   子仓库 Release 附件。
-- 子仓库只保存插件清单、说明和许可证文件，二进制 zip 不存入 Git（单个 29–235 MB）。
+- 子仓库只保存插件清单、说明和许可证文件，二进制 zip 不存入 Git（单个 29–252 MB）。
 
 ## 校验与签名
 
